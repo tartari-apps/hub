@@ -1,0 +1,7 @@
+.env
+*.pdf
+*.csv
+*.xlsx
+*.ods
+banco_de_dados/
+privado/
