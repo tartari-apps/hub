@@ -1,5 +1,5 @@
 // Service worker: guarda o app no aparelho para abrir mesmo sem internet.
-const CACHE = 'hub-v1';
+const CACHE = 'hub-v2';
 const FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
